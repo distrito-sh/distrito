@@ -1,2 +1,2 @@
-# distrito
+# Distrito Shoes
 Distrito Shoes
